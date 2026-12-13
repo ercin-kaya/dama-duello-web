@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="tr" data-lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dama Düello — Türk Daması &amp; Klasik Dama Ligi</title>
+  <meta
+    name="description"
+    content="Dama Düello: 16 taşlı Türk Daması ve 12 taşlı Klasik Çapraz Dama, Minimax/Alpha-Beta akıllı bot ve 5 kademeli lig sistemi. iOS ve Android için."
+  />
+  <meta property="og:title" content="Dama Düello — Lig Sistemli Strateji Arenası" />
+  <meta
+    property="og:description"
+    content="Türk Daması (16 Taş) & Klasik Dama (12 Taş), 30sn Lig Maçları, Akıllı Bot ve Yerel Lig İlerlemesi."
+  />
+  <meta property="og:image" content="assets/icon.png" />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/png" href="assets/favicon.png" />
+  <link rel="apple-touch-icon" href="assets/icon.png" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/icon.png" alt="Dama Düello" />
+        <span>Dama Düello</span>
+      </a>
+
+      <nav class="nav-links">
+        <a href="index.html" class="active" data-i18n="nav.home">Ana Sayfa</a>
+        <a href="#features" data-i18n="nav.features">Özellikler</a>
+        <a href="#stores" data-i18n="nav.store">Mağazalar</a>
+        <a href="privacy.html" data-i18n="nav.privacy">Gizlilik</a>
+        <a href="support.html" data-i18n="nav.support">Destek</a>
+      </nav>
+
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button type="button" class="lang-btn active" data-set-lang="tr">TR</button>
+        <button type="button" class="lang-btn" data-set-lang="en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="pill">
+            <span class="pill-dot"></span>
+            <span data-i18n="hero.pill">Türk Daması (16) • Klasik Dama (12) • Lig Sistemi</span>
+          </div>
+
+          <h1>
+            <span data-i18n="hero.titleBefore">Stratejini Konuştur, </span><span class="gradient-text" data-i18n="hero.titleHighlight">Dama Düellosunu</span><span data-i18n="hero.titleAfter"> Kazan.</span>
+          </h1>
+
+          <p class="hero-lead" data-i18n="hero.lead">
+            Dama Düello; dikey/yatay 16 taşlı Türk Daması ve 12 taşlı Klasik Çapraz Dama kurallarını,
+            Minimax/Alpha-Beta akıllı botu ve Bronz'dan Efsane'ye uzanan lig sistemini koyu ahşap &amp; neon tasarımda buluşturur.
+          </p>
+
+          <div class="cta-row">
+            <a href="#stores" class="btn btn-primary" data-i18n="hero.ctaPlay">Google Play &amp; App Store</a>
+            <a href="privacy.html" class="btn btn-secondary" data-i18n="hero.ctaPrivacy">Gizlilik Politikası</a>
+            <a href="support.html" class="btn btn-secondary" data-i18n="hero.ctaSupport">Destek &amp; Kurallar</a>
+          </div>
+
+          <div class="trust-metrics">
+            <div class="metric">
+              <strong data-i18n="hero.m1Val">16 &amp; 12 Taş</strong>
+              <span data-i18n="hero.m1">Çift Oyun Modu</span>
+            </div>
+            <div class="metric">
+              <strong data-i18n="hero.m2Val">3 Seviye</strong>
+              <span data-i18n="hero.m2">Akıllı Bot Zorluğu</span>
+            </div>
+            <div class="metric">
+              <strong data-i18n="hero.m3Val">Sıfır</strong>
+              <span data-i18n="hero.m3">Reklam &amp; İzleyici</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-card">
+          <div class="hero-card-top">
+            <img src="assets/icon.png" alt="Dama Düello Icon" />
+            <div>
+              <div style="font-weight: 900; font-size: 18px;">Dama Düello</div>
+              <div style="font-size: 13px; color: var(--text-sec);" data-i18n="hero.cardSub">
+                Lig Sistemli Strateji Arenası
+              </div>
+            </div>
+          </div>
+
+          <div class="mini-board" aria-hidden="true">
+            <div class="sq light"></div>
+            <div class="sq dark"><div class="piece b"></div></div>
+            <div class="sq light"></div>
+            <div class="sq dark"><div class="piece b king"></div></div>
+
+            <div class="sq dark"></div>
+            <div class="sq light"></div>
+            <div class="sq dark"></div>
+            <div class="sq light"></div>
+
+            <div class="sq light"></div>
+            <div class="sq dark"><div class="piece w king"></div></div>
+            <div class="sq light"></div>
+            <div class="sq dark"></div>
+
+            <div class="sq dark"><div class="piece w"></div></div>
+            <div class="sq light"></div>
+            <div class="sq dark"><div class="piece w"></div></div>
+            <div class="sq light"></div>
+          </div>
+
+          <div class="league-pills">
+            <span class="league-chip" style="color: #F59E0B;">Bronz</span>
+            <span class="league-chip" style="color: #CBD5E1;">Gümüş</span>
+            <span class="league-chip" style="color: #FACC15;">Altın</span>
+            <span class="league-chip" style="color: #22D3EE;">Elmas</span>
+            <span class="league-chip" style="color: #E879F9;">Efsane</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <h2 class="section-title" data-i18n="feat.title">Öne Çıkan Özellikler</h2>
+        <p class="section-sub" data-i18n="feat.sub">Gerçek kural doğruluğu, akıcı animasyonlar ve dokunsal geri bildirim.</p>
+
+        <div class="cards-grid">
+          <div class="card">
+            <h3 data-i18n="feat.f1t">Türk Daması &amp; Klasik Dama</h3>
+            <p data-i18n="feat.f1p">En çok taş yeme zorunluluğu, 180° geri dönüş yasağı olan uçan dama ve klasik çapraz zincir atlamalar eksiksiz uygulanır.</p>
+          </div>
+          <div class="card">
+            <h3 data-i18n="feat.f2t">Minimax &amp; Alpha-Beta Bot</h3>
+            <p data-i18n="feat.f2p">Kolay, Orta ve Zor seviyelerinde derinlemesine arama yapan akıllı yapay zeka ile her seviyede gerçek rekabet.</p>
+          </div>
+          <div class="card">
+            <h3 data-i18n="feat.f3t">5 Kademeli Lig &amp; Seri</h3>
+            <p data-i18n="feat.f3p">30 saniyelik hızlı lig maçlarında kupa kazan; Bronz, Gümüş, Altın, Elmas ve Efsane liglerine yüksel, günlük serini koru.</p>
+          </div>
+          <div class="card">
+            <h3 data-i18n="feat.f4t">6 Emoji &amp; Haptics</h3>
+            <p data-i18n="feat.f4p">Koyu mermer ve ceviz ahşap tahtada taş kaydırma animasyonları, taş yeme titreşimi ve anlık emoji tepkileri.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="stores">
+      <div class="container">
+        <div class="doc-card">
+          <h2 style="margin-top: 0;" data-i18n="store.title">iOS ve Android İçin Hazır</h2>
+          <p data-i18n="store.sub">
+            Google Play Store ve Apple App Store'da yakında — aynı cihazda 2 kişilik düello, antrenman ve lig maçlarıyla oynayın.
+          </p>
+          <div class="cta-row" style="margin-bottom: 0; margin-top: 16px;">
+            <a class="btn btn-secondary" href="privacy.html" data-i18n="nav.privacy">Gizlilik Politikası</a>
+            <a class="btn btn-secondary" href="support.html" data-i18n="nav.support">Destek &amp; SSS</a>
+            <a class="btn btn-secondary" href="terms.html" data-i18n="nav.terms">Kullanım Koşulları</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span data-i18n="footer.copy">© 2026 Dama Düello • Geliştirici: Ercin Kaya</span>
+      <div class="footer-links">
+        <a href="privacy.html" data-i18n="nav.privacy">Gizlilik</a>
+        <a href="support.html" data-i18n="nav.support">Destek</a>
+        <a href="terms.html" data-i18n="nav.terms">Koşullar</a>
+        <a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
