@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Dama Düello — Gizlilik Politikası / Privacy Policy</title>
-  <meta name="description" content="Dama Düello Privacy Policy — local storage only, zero ads, zero tracking." />
+  <meta name="description" content="Dama Düello Privacy Policy — Google AdMob, iOS ATT, Supabase Realtime matchmaking, and in-app profile deletion." />
   <link rel="icon" type="image/png" href="assets/favicon.png" />
   <link rel="stylesheet" href="styles.css" />
   <script src="site.js" defer></script>
@@ -38,45 +38,52 @@
         <div class="doc-meta">
           Uygulama: <strong>Dama Düello</strong> (<code>com.damaduello.app</code>) • Geliştirici:
           <strong>Ercin Kaya</strong> (<a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a>) •
-          Son Güncelleme: 13 Aralık 2026
+          Son Güncelleme: 14 Aralık 2026
         </div>
 
         <div class="callout-safe">
-          <strong>Özet:</strong> Dama Düello (v1.0.0) kişisel verilerinizi toplamaz, üçüncü taraflarla paylaşmaz,
-          reklam veya izleme SDK'sı içermez. Tüm lig, kupa, seri ve oyun tercihleriniz yalnızca cihazınızda yerel olarak saklanır.
+          <strong>Özet:</strong> Dama Düello hesap veya üyelik zorunluluğu olmadan oynanır. Cihaz kimliğiniz
+          üzerinden tutulan takma ad/lig puanlarını dilediğiniz zaman uygulama içindeki
+          <strong>"Profili Sıfırla / Sil"</strong> butonuyla hem cihazınızdan hem sunucudan tek dokunuşla kalıcı olarak silebilirsiniz.
         </div>
 
-        <h2>1. Topladığımız Veriler</h2>
+        <h2>1. Cihaz İçi Depolama ve Çevrimiçi Profil (Supabase)</h2>
         <p>
-          <strong>Hiçbir kişisel veri toplamıyoruz.</strong> Uygulama kimlik doğrulama, konum, rehber, kamera,
-          mikrofon veya reklam tanımlayıcısı (IDFA / Advertising ID) talep etmez ve üçüncü taraf analitik ya da reklam ağı kullanmaz.
+          Oyun içi takma adınız, kupa puanınız, lig kademeniz, galibiyet/mağlubiyet sayılarınız, günlük seriniz ve
+          tema/dil tercihleriniz cihazınızda (<code>AsyncStorage</code>) saklanır. Çevrimiçi lig eşleşmesi ve oda kodu
+          düellolarını desteklemek amacıyla yalnızca seçtiğiniz takma ad, rastgele oluşturulmuş anonim cihaz kimliği
+          (<code>device_id</code>) ve oyun durumu verileri <strong>Supabase</strong> altyapısında işlenir. Gerçek ad,
+          e-posta, telefon veya konum bilgisi talep edilmez.
         </p>
 
-        <h2>2. Cihaz İçi Yerel Depolama (AsyncStorage)</h2>
+        <h2>2. Reklamlar ve İzleme İzni (Google AdMob &amp; iOS ATT)</h2>
         <p>
-          Oyun deneyiminizi sürdürebilmek için yalnızca aşağıdaki bilgiler cihazınızın yerel depolama alanında
-          (<code>@dama_duello/profile_v1</code>) saklanır ve cihazınızdan dışarı çıkmaz:
+          Uygulamayı ücretsiz sunabilmek için <strong>Google AdMob</strong> (AdSense yayıncı altyapısı) banner ve
+          maç sonrası geçiş reklamları gösterilebilir. Google AdMob, reklam sunumu, sıklık sınırlaması ve sahtecilik
+          önleme amacıyla cihaz tanımlayıcısı (iOS IDFA / Android AAID), yaklaşık IP tabanlı bölge ve reklam etkileşim
+          verilerini işleyebilir.
         </p>
-        <ul>
-          <li>Oyunda belirlediğiniz kullanıcı adı (takma ad)</li>
-          <li>Kupa puanı, mevcut lig kademesi (Bronz–Efsane), galibiyet/mağlubiyet/beraberlik sayıları ve günlük seri bilgisi</li>
-          <li>Seçtiğiniz dil (TR/EN), tercih edilen dama modu (Türk Daması / Klasik Dama) ve titreşim (haptics) ayarı</li>
-        </ul>
-
-        <h2>3. Gelecekteki Çevrimiçi Özellikler</h2>
         <p>
-          İlerleyen sürümlerde isteğe bağlı çevrimiçi eşleşme (online matchmaking) özelliği eklendiğinde, bu gizlilik
-          politikası güncellenecek ve yalnızca çevrimiçi oyuna katılmayı seçen kullanıcılar için şeffaf biçimde uygulanacaktır.
+          iOS cihazlarda uygulama ilk açılışta Apple <strong>App Tracking Transparency (ATT)</strong> izni sorar;
+          izin vermezseniz kişiselleştirilmemiş reklamlar sunulur ve izleme kimliği paylaşılmaz. Bu tercihinizi
+          iOS <em>Ayarlar → Gizlilik ve Güvenlik → Takip</em> menüsünden istediğiniz an değiştirebilirsiniz.
+        </p>
+
+        <h2>3. Veri Silme Hakkı (Uygulama İçi Silme)</h2>
+        <p>
+          Ana Lobi ekranındaki <strong>"Profili Sıfırla / Sil"</strong> butonunu kullanarak yerel verilerinizi ve
+          Supabase üzerindeki oyun profil kaydınızı anında silebilirsiniz. Ayrıca silme talepleri için
+          <a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a> adresine yazabilirsiniz.
         </p>
 
         <h2>4. Çocukların Gizliliği</h2>
         <p>
-          Dama Düello hiçbir kullanıcıdan kişisel bilgi toplamadığı için 13 yaş altı çocuklar dahil hiçbir yaş grubuna ait kişisel veriyi işlemez.
+          Dama Düello 13 yaş altı çocuklardan bilerek kişisel veri toplamaz ve yaşa uygun reklam ilkelerine uyar.
         </p>
 
         <h2>5. İletişim</h2>
         <p>
-          Gizlilik politikasıyla ilgili tüm sorularınız için bizimle doğrudan iletişime geçebilirsiniz:
+          Gizlilikle ilgili sorularınız için:
           <a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a>
         </p>
       </article>
@@ -86,44 +93,50 @@
         <div class="doc-meta">
           App: <strong>Dama Düello / Checkers Duel</strong> (<code>com.damaduello.app</code>) • Developer:
           <strong>Ercin Kaya</strong> (<a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a>) •
-          Last Updated: December 13, 2026
+          Last Updated: December 14, 2026
         </div>
 
         <div class="callout-safe">
-          <strong>Summary:</strong> Dama Düello (v1.0.0) collects zero personal data, shares nothing with third parties,
-          and contains zero ads or tracking SDKs. All league, trophy, streak, and preference data stays strictly on your device.
+          <strong>Summary:</strong> Dama Düello requires no account registration or login. You can permanently delete
+          your local and cloud gameplay profile at any time using the in-app <strong>"Reset / Delete Profile"</strong> action.
         </div>
 
-        <h2>1. Data We Collect</h2>
+        <h2>1. Local Storage &amp; Online Matchmaking Data (Supabase)</h2>
         <p>
-          <strong>We do not collect any personal data.</strong> The app does not access location, contacts, camera,
-          microphone, or advertising identifiers (IDFA / AAID), and includes no third-party analytics or ad networks.
+          Your chosen nickname, trophy score, league tier, win/loss/draw stats, daily streak, and theme/language
+          preferences are stored locally on your device (<code>AsyncStorage</code>). To power online league matchmaking
+          and room-code duels, only a randomly generated anonymous device identifier (<code>device_id</code>),
+          your chosen nickname, trophy rating, and live board moves are synchronized via <strong>Supabase</strong>.
+          We never ask for your real name, email, phone number, or precise location.
         </p>
 
-        <h2>2. On-Device Local Storage (AsyncStorage)</h2>
+        <h2>2. Advertising &amp; Tracking Transparency (Google AdMob &amp; iOS ATT)</h2>
         <p>
-          To preserve your local progression, the following non-personal game state is stored strictly on your device
-          (<code>@dama_duello/profile_v1</code>) and never leaves your phone:
+          To keep the game free, Dama Düello integrates <strong>Google AdMob</strong> for banner and between-match
+          interstitial ads. Google AdMob may process advertising identifiers (IDFA / AAID), ad interaction metrics, and
+          technical diagnostics to deliver and measure ads.
         </p>
-        <ul>
-          <li>Custom in-game nickname you choose</li>
-          <li>Trophy score, league tier (Bronze–Legend), win/loss/draw totals, and daily streak</li>
-          <li>Language preference (TR/EN), preferred game variant (Turkish / Classic), and haptics setting</li>
-        </ul>
-
-        <h2>3. Future Online Features</h2>
         <p>
-          If optional online matchmaking is introduced in a future update, this Privacy Policy will be updated prior to release.
+          On iOS, we ask for your permission via Apple's <strong>App Tracking Transparency (ATT)</strong> prompt. If
+          you decline, non-personalized ads are served without cross-app tracking. You may revoke tracking permission
+          at any time in iOS <em>Settings → Privacy &amp; Security → Tracking</em>.
+        </p>
+
+        <h2>3. In-App Data Deletion</h2>
+        <p>
+          Tap <strong>"Reset / Delete Profile"</strong> in the main lobby at any time to immediately erase both your
+          on-device profile and your Supabase cloud profile record, or email
+          <a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a>.
         </p>
 
         <h2>4. Children's Privacy</h2>
         <p>
-          Because Dama Düello collects no personal information from anyone, it does not collect personal data from children under 13.
+          Dama Düello does not knowingly collect personal information from children under 13.
         </p>
 
         <h2>5. Contact</h2>
         <p>
-          For any privacy questions, contact us at:
+          For any privacy inquiries, contact:
           <a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a>
         </p>
       </article>
