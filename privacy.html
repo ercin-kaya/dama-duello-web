@@ -42,18 +42,20 @@
         </div>
 
         <div class="callout-safe">
-          <strong>Özet:</strong> Dama Düello hesap veya üyelik zorunluluğu olmadan oynanır. Cihaz kimliğiniz
-          üzerinden tutulan takma ad/lig puanlarını dilediğiniz zaman uygulama içindeki
-          <strong>"Profili Sıfırla / Sil"</strong> butonuyla hem cihazınızdan hem sunucudan tek dokunuşla kalıcı olarak silebilirsiniz.
+          <strong>Özet:</strong> Dama Düello'yu misafir olarak hesap açmadan oynayabilir veya isteğe bağlı olarak
+          <strong>e-posta ile giriş yaparak</strong> maç geçmişinizi, arkadaş listenizi ve liderlik tablosu puanlarınızı
+          bulutta saklayabilirsiniz. İstediğiniz zaman Profil ekranındaki
+          <strong>"Hesabı ve Verileri Kalıcı Sil"</strong> butonuyla hesabınızı ve tüm verilerinizi tek dokunuşla kalıcı olarak silebilirsiniz.
         </div>
 
-        <h2>1. Cihaz İçi Depolama ve Çevrimiçi Profil (Supabase)</h2>
+        <h2>1. Cihaz İçi Depolama, İsteğe Bağlı E-posta Hesabı ve Sosyal Özellikler (Supabase)</h2>
         <p>
           Oyun içi takma adınız, kupa puanınız, lig kademeniz, galibiyet/mağlubiyet sayılarınız, günlük seriniz ve
-          tema/dil tercihleriniz cihazınızda (<code>AsyncStorage</code>) saklanır. Çevrimiçi lig eşleşmesi ve oda kodu
-          düellolarını desteklemek amacıyla yalnızca seçtiğiniz takma ad, rastgele oluşturulmuş anonim cihaz kimliği
-          (<code>device_id</code>) ve oyun durumu verileri <strong>Supabase</strong> altyapısında işlenir. Gerçek ad,
-          e-posta, telefon veya konum bilgisi talep edilmez.
+          tema/dil tercihleriniz cihazınızda (<code>AsyncStorage</code>) saklanır. Çevrimiçi lig eşleşmesi, oda kodu
+          düelloları, arkadaş listesi, çevrimiçi/çevrimdışı durum göstergesi ve haftalık/aylık/yıllık liderlik tablosu
+          özelliklerini sunabilmek için takma adınız, rastgele oluşturulmuş profil kimliği, maç geçmişi, arkadaşlık
+          bağlantıları ve (kayıt olmayı seçerseniz) e-posta adresiniz <strong>Supabase</strong> altyapısında güvenli
+          şekilde saklanır. Telefon numarası veya konum bilgisi talep edilmez.
         </p>
 
         <h2>2. Reklamlar ve İzleme İzni (Google AdMob &amp; iOS ATT)</h2>
@@ -69,10 +71,11 @@
           iOS <em>Ayarlar → Gizlilik ve Güvenlik → Takip</em> menüsünden istediğiniz an değiştirebilirsiniz.
         </p>
 
-        <h2>3. Veri Silme Hakkı (Uygulama İçi Silme)</h2>
+        <h2>3. Veri ve Hesap Silme Hakkı (Uygulama İçi Silme)</h2>
         <p>
-          Ana Lobi ekranındaki <strong>"Profili Sıfırla / Sil"</strong> butonunu kullanarak yerel verilerinizi ve
-          Supabase üzerindeki oyun profil kaydınızı anında silebilirsiniz. Ayrıca silme talepleri için
+          Profil ekranındaki <strong>"Hesabı ve Verileri Kalıcı Sil"</strong> butonunu kullanarak yerel verilerinizi,
+          e-posta kimlik doğrulama hesabınızı, maç geçmişinizi ve arkadaşlık kayıtlarınızı anında kalıcı olarak
+          silebilirsiniz. Ayrıca silme talepleri için
           <a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a> adresine yazabilirsiniz.
         </p>
 
@@ -97,17 +100,19 @@
         </div>
 
         <div class="callout-safe">
-          <strong>Summary:</strong> Dama Düello requires no account registration or login. You can permanently delete
-          your local and cloud gameplay profile at any time using the in-app <strong>"Reset / Delete Profile"</strong> action.
+          <strong>Summary:</strong> Dama Düello can be played as a guest with no login required, or you can optionally
+          sign in with email to sync your match history, online friends list, and leaderboard points. You can permanently
+          delete your account and all associated cloud and local data at any time using the in-app
+          <strong>"Delete Account Permanently"</strong> button in the Profile tab.
         </div>
 
-        <h2>1. Local Storage &amp; Online Matchmaking Data (Supabase)</h2>
+        <h2>1. Local Storage, Optional Email Account &amp; Social Features (Supabase)</h2>
         <p>
           Your chosen nickname, trophy score, league tier, win/loss/draw stats, daily streak, and theme/language
-          preferences are stored locally on your device (<code>AsyncStorage</code>). To power online league matchmaking
-          and room-code duels, only a randomly generated anonymous device identifier (<code>device_id</code>),
-          your chosen nickname, trophy rating, and live board moves are synchronized via <strong>Supabase</strong>.
-          We never ask for your real name, email, phone number, or precise location.
+          preferences are stored locally on your device (<code>AsyncStorage</code>). To power online league matchmaking,
+          friends lists, online presence status, match history, and weekly/monthly/yearly leaderboards, your profile
+          stats, friend code, friendships, match records, and (only if you choose to register or sign in) your email
+          address are stored securely via <strong>Supabase</strong>. We never ask for your phone number or precise location.
         </p>
 
         <h2>2. Advertising &amp; Tracking Transparency (Google AdMob &amp; iOS ATT)</h2>
@@ -122,10 +127,10 @@
           at any time in iOS <em>Settings → Privacy &amp; Security → Tracking</em>.
         </p>
 
-        <h2>3. In-App Data Deletion</h2>
+        <h2>3. In-App Account &amp; Data Deletion</h2>
         <p>
-          Tap <strong>"Reset / Delete Profile"</strong> in the main lobby at any time to immediately erase both your
-          on-device profile and your Supabase cloud profile record, or email
+          Tap <strong>"Delete Account Permanently"</strong> in the Profile tab at any time to immediately erase your
+          email authentication user, cloud profile, match history, friends connections, and on-device data, or email
           <a href="mailto:ercinkaya34@gmail.com">ercinkaya34@gmail.com</a>.
         </p>
 
